@@ -1,0 +1,9 @@
+package com.example.demo.repository;
+import com.example.demo.entity.Content;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ContentRepository extends JpaRepository<Content, Long> {
+    Page<Content> findByCreatedBy(Long createdBy, Pageable pageable);
+}

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9b60bb65-b89c-457c-8379-e0615430b187" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Auth/Login.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Auth/Login.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Auth/Register.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Auth/Register.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Categories/DeleteCategory.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Categories/DeleteCategory.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Categories/GetAllCategories.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Categories/GetAllCategories.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Categories/UpdateCategory.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Categories/UpdateCategory.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Comments/DeleteComment.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Comments/DeleteComment.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Comments/GetCommentsByContent.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Comments/GetCommentsByContent.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Comments/UpdateComment.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Comments/UpdateComment.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Contents/CreateContent.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Contents/CreateContent.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Contents/DeleteContent.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Contents/DeleteContent.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Contents/GetAllContents.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Contents/GetAllContents.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Contents/UpdateContent.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Contents/UpdateContent.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ProtectedRoute.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ProtectedRoute.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Purchases/DeletePurchase.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Purchases/DeletePurchase.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Purchases/GetMyPurchases.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Purchases/GetMyPurchases.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Purchases/UpdatePurchase.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Purchases/UpdatePurchase.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/contexts/AuthContext.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/contexts/AuthContext.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/Dashboard.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/Dashboard.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/api.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2sLzoWXujHokzNGCtTdTHW2Ji0f" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Lobivin/Desktop/bilisim garaji/frontend/src/components/Auth&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.4\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Lobivin\Desktop\bilisim garaji\frontend\src\components\Auth" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.18034.62" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.18034.62" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9b60bb65-b89c-457c-8379-e0615430b187" name="Changes" comment="" />
+      <created>1738249818250</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1738249818250</updated>
+      <workItem from="1738249820273" duration="1938000" />
+      <workItem from="1738257213301" duration="8798000" />
+      <workItem from="1738347389806" duration="1852000" />
+      <workItem from="1738352531172" duration="5330000" />
+      <workItem from="1738488498221" duration="229000" />
+      <workItem from="1738488745232" duration="1595000" />
+      <workItem from="1738490773890" duration="44000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
